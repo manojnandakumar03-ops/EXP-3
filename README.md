@@ -53,17 +53,13 @@ To control the status of the given lamp by using two-way switches.
 **Figure 1:** Staircase wiring – direct connection
 
 ### Tabulation 1: Truth table – direct connection
-
+<img width="947" height="631" alt="image" src="https://github.com/user-attachments/assets/a68c39b1-485b-4d67-85f7-bd2583e9d887" />
 *Enter the switch position as UP / DOWN (or 1 / 0) and the lamp status as ON / OFF for each combination.*
 
 
 ## B. CROSS CONNECTION
 
 ### Circuit diagram
-
-<img width="947" height="631" alt="image" src="https://github.com/user-attachments/assets/a68c39b1-485b-4d67-85f7-bd2583e9d887" />
-
-
 
 <img width="435" height="217" alt="image" src="https://github.com/user-attachments/assets/d8cb7606-31a6-4b7e-8ea8-9523f1b688b1" />
 
